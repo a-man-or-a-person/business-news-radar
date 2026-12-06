@@ -17,3 +17,4 @@ jobs:
       - run: python -m pip check
       - run: python -m pytest
       - run: python demo.py --output demo-output
+      - run: python demo_v2.py
